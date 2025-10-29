@@ -1,8 +1,9 @@
 this is a notes files
+<<<<<<< HEAD
 this will be used to practice
 Summary:
 This is a slightly different version of the summary.
 It was written directly on the main branch to test a merge conflict.
 
 Extra:
-some extra notes here
+some extra notes heregi
