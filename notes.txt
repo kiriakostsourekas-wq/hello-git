@@ -1,2 +1,5 @@
 this is a notes files
-this will be used to practice
+this will be used to practice.
+Summary:
+This repository was created to practice basic Git and GitHub commands.
+Learned: init, add, commit, push, pull, and branching.
